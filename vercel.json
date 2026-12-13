@@ -33,5 +33,11 @@
         }
       ]
     }
+  ],
+  "rewrites": [
+    {
+      "source": "/api/lanzamientos",
+      "destination": "https://www.diosmasgym.com/api/common?action=lanzamientos"
+    }
   ]
 }
